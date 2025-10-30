@@ -1,0 +1,20 @@
+.row1{
+    width: 110px;
+    height: 90px;
+    border-radius: 200px;
+    text-align: center;
+    align-items: center;
+}
+
+.submit-btn{
+    background-color: green;
+    color: white;
+    width: 150px;
+    height: 30px;
+}
+
+.row4{
+    background-color: rgb(154, 12, 12);
+    color: white;
+}
+
